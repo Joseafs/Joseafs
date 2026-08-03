@@ -115,3 +115,11 @@ TypeScript     -> Strong typing, contracts and reusable domain models
 Testing        -> Behavioral tests, mocks, factories and reliable delivery
 Performance    -> Responsive interfaces, loading states and production monitoring
 Quality        -> Clean Code, code review, documentation and continuous improvement
+```
+
+<div align="center">
+
+Open to remote frontend opportunities and product-focused technical collaborations.
+
+<sub> GitHub City visualization: <a href="https://www.thegitcity.com/dev/joseafs">view my city</a> </sub> </div> 
+
