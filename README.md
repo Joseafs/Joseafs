@@ -2,52 +2,89 @@
 
 # Sabino
 
-### Senior Front-end Engineer  
-React • Next.js • TypeScript • Front-end Architecture
+### Senior Frontend Engineer
 
-Building scalable front-end applications with focus on product experience, reusable components, performance, tests and maintainability.
+React • Next.js • TypeScript • Frontend Architecture
+
+Building maintainable digital products with focus on architecture, performance, testing and product experience.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseafs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-joseafs/)
-[![GitHub](https://img.shields.io/badge/GitHub-Joseafs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Joseafs)
 
 </div>
 
 ---
 
-## About
+## About me
 
-<table>
-<tr>
-<td width="60%">
+I'm a Senior Frontend Engineer with over 10 years of experience building and evolving digital products using React, Next.js and TypeScript.
 
-I'm a Senior Front-end Engineer focused on building and evolving digital products using React, Next.js and TypeScript.
+I work hands-on across frontend architecture, reusable components, design systems, REST API integrations, payment flows, automated testing, performance and code quality.
 
-I have experience with front-end architecture, reusable components, design systems, REST API integrations, checkout and payment flows, automated tests, performance improvements and code quality.
+I also contribute through code reviews, technical guidance and collaboration with Backend, Product and Design teams.
 
-Most of my professional contributions are in private repositories due to commercial products and confidentiality agreements.
-
-</td>
-<td width="40%">
-
-**Core strengths**
-
-- Front-end Architecture
-- React / Next.js
-- TypeScript
-- Design Systems
-- Testing
-- Performance
-- UX
-- Clean Code
-- Technical Leadership
-
-</td>
-</tr>
-</table>
+My public repositories include architecture studies, reusable foundations and technical challenges created throughout my professional evolution. Most production contributions remain private due to commercial confidentiality.
 
 ---
 
-## Tech Stack
+## Core expertise
+
+- Frontend architecture
+- React and Next.js applications
+- TypeScript and strongly typed contracts
+- Reusable components and Design Systems
+- Complex forms and product flows
+- REST API and payment integrations
+- Automated testing
+- Performance and maintainability
+- Code review and technical guidance
+- Product, Design and Backend collaboration
+
+---
+
+## Featured project
+
+### [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub)
+
+A full-stack architecture case for managing fictional credit proposals.
+
+The project demonstrates how frontend, API contracts, business rules, persistence, analytics, testing, CI/CD and infrastructure can evolve together inside a monorepo.
+
+**Highlights:**
+
+- React, Vite and TypeScript
+- pnpm workspaces and Turborepo
+- Shared contracts with Zod
+- Reusable UI library and Storybook
+- Fastify API and MongoDB
+- Automated tests and GitHub Actions
+- Authentication and role-based authorization
+- Vercel, Render and MongoDB Atlas
+- Terraform and Databricks integration
+
+[Live application](https://credit-decision-hub-web.vercel.app) ·
+[API documentation](https://credit-decision-api.onrender.com/documentation/)
+
+---
+
+## Public journey
+
+These repositories represent different stages of my frontend development journey.
+
+### [Next.js Boilerplate](https://github.com/Joseafs/boilerplate-next-styled-2024)
+
+Reusable Next.js foundation with TypeScript, Styled Components, Testing Library, Storybook, Axios, ESLint and Prettier.
+
+### [Products CRUD Challenge](https://github.com/Joseafs/challenge-crud-dummyjson-next14)
+
+Next.js application focused on CRUD operations, API integration, reusable components, forms, testing and code organization.
+
+### [Scheduling Application](https://github.com/Joseafs/nextjs-agendamentos)
+
+Scheduling flow developed with Next.js, TypeScript, Formik, Styled Components and automated tests.
+
+---
+
+## Tech stack
 
 <div align="center">
 
@@ -55,75 +92,26 @@ Most of my professional contributions are in private repositories due to commerc
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
 ![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styled-components&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testing-library&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 </div>
 
 ---
 
-## What I work with
-
-<table>
-<tr>
-<td width="50%">
-
-### Front-end Engineering
-
-- React and Next.js applications
-- Component architecture
-- Reusable UI components
-- Design systems
-- Complex forms and user flows
-- Responsive interfaces
-- Performance and UX improvements
-
-</td>
-<td width="50%">
-
-### Product & Quality
-
-- REST API integrations
-- Checkout and payment flows
-- Automated tests
-- Code quality
-- Clean Code practices
-- Documentation
-- Code review
-- Technical guidance
-
-</td>
-</tr>
-</table>
-
----
-
-## Technical focus
+## Engineering principles
 
 ```txt
-React.js       -> Component architecture, hooks, forms and product flows
-Next.js        -> App structure, routing, SSR/SSG and performance
-TypeScript     -> Strong typing, interfaces, services and reusable models
-Testing        -> Jest, React Testing Library, mocks and test factories
-Architecture   -> Clean Code, modular structure and maintainability
-UX/Performance -> Responsive UI, loading states and scalable interfaces
-```
-
----
-
-## 🏙️ GitHub City
-
-<div align="left">
-
-
-[![GitHub City](https://github.com/user-attachments/assets/628dd431-cf05-48a1-b117-fddf6359b2df)](https://www.thegitcity.com/dev/joseafs)
-
-</div>
-
-<p align="center">
-A visual representation of my GitHub activity and repositories.
-</p>
+Architecture   -> Modular boundaries, maintainability and clear responsibilities
+React          -> Component architecture, hooks, forms and product flows
+Next.js        -> Routing, rendering strategies, SEO and performance
+TypeScript     -> Strong typing, contracts and reusable domain models
+Testing        -> Behavioral tests, mocks, factories and reliable delivery
+Performance    -> Responsive interfaces, loading states and production monitoring
+Quality        -> Clean Code, code review, documentation and continuous improvement
