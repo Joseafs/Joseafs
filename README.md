@@ -18,7 +18,7 @@ React.js · Next.js · TypeScript · Technical SEO
 
 Senior Software Engineer com 12 anos de experiência construindo e evoluindo aplicações web e produtos digitais em produção, passando por fintech, banco, agronegócio e educação.
 
-Atuação hands-on, da análise do problema e das decisões de arquitetura até a entrega em produção, com experiência em liderança técnica, arquitetura Front-end, bibliotecas reutilizáveis e Design Systems.
+Atuação hands-on, da análise do problema e das decisões de arquitetura até a entrega em produção. Minha principal especialidade é Front-end, com experiência profissional Full Stack em APIs, integrações, regras de negócio e persistência. Atuo como facilitador técnico entre engenharia e produto, alinhando contratos de API e responsabilidades entre sistemas.
 
 Minha experiência inclui SaaS, checkout e integrações de pagamento, plataformas administrativas, APIs, regras de negócio, autenticação, bancos de dados, testes automatizados, Web Performance e Technical SEO (AEO/GEO). Valorizo software simples de manter, responsabilidades bem definidas e troca de conhecimento por meio de Code Review e mentoria.
 
@@ -26,9 +26,13 @@ Minha experiência inclui SaaS, checkout e integrações de pagamento, plataform
 
 | Contexto | Contribuições |
 | --- | --- |
-| **Firepay — Tech Lead** | Promovido em 10 meses; liderança técnica de até 5 desenvolvedores Front-end, colaboração com Back-end e QA, arquitetura de checkout e painel administrativo. |
+| **Firepay — Tech Lead** | Promovido em 10 meses; liderança técnica de até 5 desenvolvedores Front-end e atuação transversal com Back-end, QA e Produto na evolução de checkout, painel administrativo e webinars. |
+| **Modernização de aplicações** | Iniciei a adoção de TypeScript em aplicações originalmente JavaScript; introduzi SOLID, padrões de hooks, componentização, Formik/Context API e organização de integrações assíncronas com Axios. |
+| **Integração e arquitetura** | Definição de contratos e retornos de endpoints, regras de negócio, responsabilidades entre sistemas e estratégias BFF, em colaboração com as equipes. |
+| **HotWebinar — Full Stack** | Evolução de APIs e webhooks de pagamentos, associação de compras a assinaturas, mudanças de schema e tratamento de eventos financeiros. |
+| **Billing e assinaturas** | Migração de contratos entre plataformas de pagamento, cálculo de rateio entre planos, geração de checkout e consistência dos dados. Evolução dos controles de acesso relacionados à situação contratual. |
 | **Performance** | Com o time, otimizei telas do painel que levavam até 10 segundos para carregar, chegando a menos de 1 segundo em telas específicas. |
-| **Design Systems** | Criação de biblioteca versionada de componentes na Firepay, com Storybook, reutilização e padronização entre aplicações. |
+| **Design Systems** | Evolução da biblioteca de componentes da Firepay, com versionamento, Storybook, componentes atômicos quando adequados e padronização entre aplicações. |
 | **Paraná Banco** | Landing pages, testes A/B, analytics e Blog do Consignado com Next.js, SSG e WordPress API. |
 | **Seedz e Curso Beta** | Componentização, testes automatizados e evolução de produtos de agronegócio e educação. |
 
@@ -39,8 +43,8 @@ As contribuições profissionais são descritas com base na minha trajetória; a
 Os níveis refletem a profundidade da minha experiência **por área**, não uma nota para cada biblioteca, uma certificação ou uma equivalência direta a cargos.
 
 - **Avançado:** experiência profissional recorrente, decisões técnicas, evolução de soluções e revisão de implementações.
-- **Aplicado:** experiência prática em projetos de ponta a ponta ou estudos arquiteturais, com entregas demonstráveis.
-- **Em aprofundamento:** experiência de implementação já adquirida, ampliando o domínio de cenários mais complexos.
+- **Aplicado em produção:** experiência profissional direta em implementação e evolução de sistemas reais, sem pressupor especialização avançada em toda a área.
+- **Aplicado:** experiência prática em projetos independentes ou estudos arquiteturais, com entregas demonstráveis.
 
 | Área | Profundidade | Evidência e contexto de aplicação |
 | --- | --- | --- |
@@ -49,13 +53,16 @@ Os níveis refletem a profundidade da minha experiência **por área**, não uma
 | Liderança técnica | **Avançado** | Liderança de até 5 devs, mentoria, 1:1s, Code Review, refinamento, planejamento e decisões arquiteturais. |
 | Qualidade de software | **Avançado** | Testes comportamentais, integração e E2E, revisão de código e gates de qualidade em aplicações e monorepos. |
 | Web Performance e Technical SEO | **Avançado** | Otimizações no Firepay, SSG no Paraná Banco e indexação, renderização e SEO técnico no Casa das Bruxas. AEO/GEO como práticas aplicadas em evolução. |
-| Arquitetura Full Stack | **Aplicado** | [Casa das Bruxas](https://casadasbruxas.com/) e [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub): BFF, APIs, serviços, persistência, contratos e monorepos. |
+| Arquitetura Full Stack | **Aplicado em produção** | Firepay e HotWebinar: desenho de contratos de API, BFF, regras de negócio, integração entre serviços e evolução de fluxos de ponta a ponta. |
+| Integrações e pagamentos | **Avançado** | Experiência recorrente em fintech: gateways, webhooks, billing, assinaturas, migração de contratos, rateio, idempotência e consistência entre sistemas. |
 | Engenharia de agentes de IA | **Aplicado · prática estruturada** | Especificações, contexto, skills, seleção de modelos, orquestração, hooks de proteção e revisão independente em projetos próprios. |
-| Engenharia Back-end | **Em aprofundamento** | API Node.js/Fastify no Credit Decision Hub e camada de servidor, autenticação, autorização e pagamentos no Casa das Bruxas. |
-| Bancos de dados | **Em aprofundamento** | MySQL em experiências profissionais anteriores; MongoDB no Credit Decision Hub; PostgreSQL/Supabase, migrations, modelagem e RLS no Casa das Bruxas. |
+| Engenharia Back-end | **Aplicado em produção** | HotWebinar: Node.js, Fastify, TypeScript, serviços de pagamento, webhooks, regras de assinatura e controle de acesso. |
+| Bancos de dados | **Aplicado em produção** | PostgreSQL/Prisma e MongoDB no HotWebinar: evolução de schema, migrations, compatibilidade com legado e histórico de eventos; MySQL em experiências anteriores. |
 | DevOps e infraestrutura | **Aplicado** | CI/CD com GitHub Actions, deploys com Dokploy e Vercel, Render e estudos práticos de Terraform. |
 
 ## Projetos em destaque
+
+Os projetos abaixo complementam a experiência profissional. As POCs são demonstrativos arquiteturais, não substitutos de experiência corporativa.
 
 | Projeto | Contexto | O que demonstra |
 | --- | --- | --- |
@@ -106,8 +113,8 @@ Exemplo de aplicação: nos meus projetos de desenvolvimento de jogos, utilizo d
 | Arquitetura | SOLID, Design Systems, Monorepos, Turborepo, BFF, Micro Frontends |
 | Renderização e SEO | App Router, Server Components, SSR, SSG, ISR, Code Splitting, Web Performance, Technical SEO, AEO, GEO, WordPress API |
 | UI, estado e dados | MUI, Tailwind CSS, Styled Components, SCSS, React Query, Zustand, Context API, React Hook Form, Formik, Yup, Zod, TanStack Table, Recharts, FullCalendar, Storybook, Figma |
-| Integrações | REST APIs, contratos de API, autenticação, integrações de pagamento |
-| Back-end e persistência | Node.js, Fastify, SQL, PostgreSQL, MySQL, MongoDB, Supabase, RBAC, RLS |
+| Integrações | REST APIs, Axios, contratos de API, autenticação, gateways, webhooks, billing, assinaturas, idempotência |
+| Back-end e persistência | Node.js, Fastify, SQL, PostgreSQL, Prisma, MySQL, MongoDB, Supabase, migrations, RBAC, RLS |
 | Qualidade e observabilidade | Jest, React Testing Library, Vitest, Playwright, SonarJS, ESLint, Sentry, Code Review |
 | Entrega e ferramentas | Git, GitHub, GitHub Actions, CI/CD, Vite, pnpm, Webpack, Vercel, Render, Dokploy, Terraform |
 | Analytics | Google Tag Manager, Google Analytics |
