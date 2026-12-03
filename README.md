@@ -2,11 +2,9 @@
 
 # Sabino
 
-### Senior Frontend Engineer
+### Senior Software Engineer | Full Stack
 
-React • Next.js • TypeScript • Frontend Architecture
-
-Building maintainable digital products with focus on architecture, performance, testing and product experience.
+React.js · Next.js · TypeScript · Technical SEO
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-joseafs-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/i-joseafs/)
 
@@ -16,110 +14,82 @@ Building maintainable digital products with focus on architecture, performance, 
 
 ## About me
 
-I'm a Senior Frontend Engineer with over 10 years of experience building and evolving digital products using React, Next.js and TypeScript.
+Senior Software Engineer with 12 years of experience building and evolving web applications and digital products across fintech, banking, agribusiness and education.
 
-I work hands-on across frontend architecture, reusable components, design systems, REST API integrations, payment flows, automated testing, performance and code quality.
+I work hands-on from problem analysis and architectural decisions to production delivery, with a background in technical leadership, frontend architecture, reusable libraries and Design Systems.
 
-I also contribute through code reviews, technical guidance and collaboration with Backend, Product and Design teams.
+My experience includes SaaS, checkout and payment integrations, administrative platforms, APIs, business rules, authentication, databases, automated testing, Web Performance and Technical SEO (AEO/GEO). I value maintainable software, clear boundaries, evidence-based decisions and knowledge sharing through code review and mentoring.
 
-My public repositories include architecture studies, reusable foundations and technical challenges created throughout my professional evolution. Most production contributions remain private due to commercial confidentiality.
+Most of my professional contributions remain private due to commercial confidentiality. My public projects complement that experience with demonstrable architecture and engineering practices.
+
+## Technical self-assessment
+
+A qualitative assessment of my experience, based on professional work and practical projects rather than arbitrary proficiency scores.
+
+| Area | Experience level | Skills and practical applications |
+| --- | --- | --- |
+| Frontend engineering | Established | React, Next.js, TypeScript, JavaScript, HTML, CSS, responsive interfaces, accessibility |
+| Frontend architecture | Established | Design Systems, component libraries, Storybook, SOLID, state management, forms and shared contracts |
+| Technical leadership | Established | Mentoring, 1:1s, feedback, onboarding, code review, technical planning and architectural decisions |
+| Software quality | Established | Jest, React Testing Library, Vitest, Playwright, ESLint, SonarJS, Sentry and automated quality gates |
+| Web Performance & Technical SEO | Established | App Router, Server Components, SSR, SSG, ISR, code splitting, Core Web Vitals, metadata, canonical URLs and structured data |
+| Full-stack architecture | Practical | Monorepos, Turborepo, BFF, REST APIs, domain boundaries, shared Zod contracts and micro frontend studies |
+| AI-assisted engineering | Structured practice | Spec-driven development, agent coordination, reusable skills, automated constraints and iterative evaluation |
+| Backend engineering | Practical · Deepening | Node.js, Fastify, authentication, JWT, RBAC, payment integrations and webhooks |
+| Databases | Practical · Deepening | SQL, PostgreSQL, Supabase, MySQL, MongoDB, migrations, data modeling and RLS |
+| DevOps & infrastructure | Practical | GitHub Actions, CI/CD, pnpm, Vercel, Render, Dokploy and Terraform |
+
+**Levels:** Established = sustained professional experience; Practical = applied in projects or POCs; Structured practice = repeatable engineering workflows; Deepening = actively developing greater technical depth.
+
+## Technical stack
+
+| Category | Technologies |
+| --- | --- |
+| UI & styling | React, Next.js, MUI, Tailwind CSS, Styled Components, SCSS, Storybook, Figma |
+| State, forms & data | React Query, Context API, Zustand, Formik, React Hook Form, Yup, Zod, TanStack Table, Recharts, FullCalendar |
+| Backend & persistence | Node.js, Fastify, REST APIs, Supabase, PostgreSQL, MySQL, MongoDB |
+| Quality & tooling | Jest, React Testing Library, Vitest, Playwright, ESLint, Git, Vite, Webpack |
+| Delivery & analytics | GitHub Actions, Vercel, Render, Dokploy, Terraform, Google Analytics, Google Tag Manager |
+
+## AI engineering practices
+
+I use AI agents within a structured software development process, with explicit specifications, controlled execution and verifiable outcomes.
+
+| Practice | Application |
+| --- | --- |
+| Spec-Driven Development (SDD) | Technical specifications, task briefs and acceptance criteria before implementation |
+| Context Engineering | Canonical documentation, decision records and project continuity |
+| Harness Engineering | Execution tooling, hooks, architectural checks and automated validation |
+| Agent Orchestration | Specialized agents, task queues, scoped delegation and independent reviews |
+| Agent Skills | Reusable procedures and standardized execution |
+| Model Routing | Rule-based model and agent selection according to task, context and cost |
+| Agent Guardrails | Automated restrictions, protected operations and approval gates |
+| Evaluator-Optimizer | Iterative review, corrective tasks, redundancy removal and validation |
+| Human-in-the-Loop (HITL) | Human approval for critical decisions and product acceptance |
+
+## Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Casa das Bruxas](https://casadasbruxas.com/) | Independent web platform; full-stack architecture with Next.js, BFF, Supabase, PostgreSQL, authorization, payments, performance and technical SEO |
+| [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub) | Full-stack portfolio POC: React, Fastify, MongoDB, Zod contracts, authentication, Databricks analytics, CI/CD and Terraform |
+| [Financial MFE Hub](https://github.com/Joseafs/financial-mfe-hub) | Architecture POC: Single-SPA, Webpack Module Federation, independent micro frontends, runtime composition and fallback |
+| [Next.js Boilerplate](https://github.com/Joseafs/boilerplate-next-styled-2024) | Reusable Next.js foundation with TypeScript, testing, Storybook and code standards |
+| [Products CRUD Challenge](https://github.com/Joseafs/challenge-crud-dummyjson-next14) | API integration, reusable components, forms and automated tests |
+| [Scheduling Application](https://github.com/Joseafs/nextjs-agendamentos) | Scheduling flows with Next.js, TypeScript, Formik and automated tests |
+
+Credit Decision Hub: [Live application](https://credit-decision-hub-web.vercel.app) · [API documentation](https://credit-decision-api.onrender.com/documentation/)
+
+## Current development focus
+
+Deepening Node.js internals, database transactions and query optimization, caching, asynchronous processing, API security and distributed systems.
 
 ---
-
-## Core expertise
-
-- Frontend architecture
-- React and Next.js applications
-- TypeScript and strongly typed contracts
-- Reusable components and Design Systems
-- Complex forms and product flows
-- REST API and payment integrations
-- Automated testing
-- Performance and maintainability
-- Code review and technical guidance
-- Product, Design and Backend collaboration
-
----
-
-## Featured project
-
-### [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub)
-
-A full-stack architecture case for managing fictional credit proposals.
-
-The project demonstrates how frontend, API contracts, business rules, persistence, analytics, testing, CI/CD and infrastructure can evolve together inside a monorepo.
-
-**Highlights:**
-
-- React, Vite and TypeScript
-- pnpm workspaces and Turborepo
-- Shared contracts with Zod
-- Reusable UI library and Storybook
-- Fastify API and MongoDB
-- Automated tests and GitHub Actions
-- Authentication and role-based authorization
-- Vercel, Render and MongoDB Atlas
-- Terraform and Databricks integration
-
-[Live application](https://credit-decision-hub-web.vercel.app) ·
-[API documentation](https://credit-decision-api.onrender.com/documentation/)
-
----
-
-## Public journey
-
-These repositories represent different stages of my frontend development journey.
-
-### [Next.js Boilerplate](https://github.com/Joseafs/boilerplate-next-styled-2024)
-
-Reusable Next.js foundation with TypeScript, Styled Components, Testing Library, Storybook, Axios, ESLint and Prettier.
-
-### [Products CRUD Challenge](https://github.com/Joseafs/challenge-crud-dummyjson-next14)
-
-Next.js application focused on CRUD operations, API integration, reusable components, forms, testing and code organization.
-
-### [Scheduling Application](https://github.com/Joseafs/nextjs-agendamentos)
-
-Scheduling flow developed with Next.js, TypeScript, Formik, Styled Components and automated tests.
-
----
-
-## Tech stack
 
 <div align="center">
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=flat-square&logo=mui&logoColor=white)
-![Styled Components](https://img.shields.io/badge/Styled_Components-DB7093?style=flat-square&logo=styled-components&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=flat-square&logo=testing-library&logoColor=white)
-![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+Open to remote software engineering, full-stack and technical leadership opportunities.
+
+<sub>GitHub City visualization: <a href="https://www.thegitcity.com/dev/joseafs">view my city</a></sub>
 
 </div>
-
----
-
-## Engineering principles
-
-```txt
-Architecture   -> Modular boundaries, maintainability and clear responsibilities
-React          -> Component architecture, hooks, forms and product flows
-Next.js        -> Routing, rendering strategies, SEO and performance
-TypeScript     -> Strong typing, contracts and reusable domain models
-Testing        -> Behavioral tests, mocks, factories and reliable delivery
-Performance    -> Responsive interfaces, loading states and production monitoring
-Quality        -> Clean Code, code review, documentation and continuous improvement
-```
-
-<div align="center">
-
-Open to remote frontend opportunities and product-focused technical collaborations.
-
-<sub> GitHub City visualization: <a href="https://www.thegitcity.com/dev/joseafs">view my city</a> </sub> </div> 
-
