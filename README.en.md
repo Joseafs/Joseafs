@@ -16,75 +16,107 @@ React.js · Next.js · TypeScript · Technical SEO
 
 ## About me
 
-Senior Software Engineer with 12 years of experience building and evolving web applications and digital products across fintech, banking, agribusiness and education.
+Senior Software Engineer with 12 years of experience building and evolving production web applications and digital products across fintech, banking, agribusiness and education.
 
-I work hands-on from problem analysis and architectural decisions to production delivery, with a background in technical leadership, frontend architecture, reusable libraries and Design Systems.
+I work hands-on from problem analysis and architectural decisions to production delivery, with experience in technical leadership, frontend architecture, reusable libraries and Design Systems.
 
-My experience includes SaaS, checkout and payment integrations, administrative platforms, APIs, business rules, authentication, databases, automated testing, Web Performance and Technical SEO (AEO/GEO). I value maintainable software, clear boundaries, evidence-based decisions and knowledge sharing through code review and mentoring.
+My experience includes SaaS, checkout and payment integrations, administrative platforms, APIs, business rules, authentication, databases, automated testing, Web Performance and Technical SEO (AEO/GEO). I value maintainable software, clear responsibilities and knowledge sharing through code review and mentoring.
 
-Most of my professional contributions remain private due to commercial confidentiality. My public projects complement that experience with demonstrable architecture and engineering practices.
+## Experience and impact
 
-## Technical self-assessment
+| Context | Contributions |
+| --- | --- |
+| **Firepay — Tech Lead** | Promoted within 10 months; technical leadership of up to 5 frontend developers, collaboration with backend and QA, checkout and administrative platform architecture. |
+| **Performance** | Worked with the team to optimize dashboard screens that took up to 10 seconds to load, bringing specific screens below 1 second. |
+| **Design Systems** | Created a versioned component library at Firepay with Storybook, enabling reuse and consistency across applications. |
+| **Paraná Banco** | Landing pages, A/B tests, analytics and the Blog do Consignado using Next.js, SSG and WordPress API. |
+| **Seedz and Curso Beta** | Component architecture, automated testing and evolution of agribusiness and education products. |
 
-A qualitative assessment of my experience, based on professional work and practical projects rather than arbitrary proficiency scores.
+Professional contributions are based on my career experience; most corporate source code is not publicly available due to commercial confidentiality.
 
-| Area | Experience level | Skills and practical applications |
+## Skills and technical self-assessment
+
+The levels describe the depth of my experience **by area**, not a score for every library, a certification or a direct mapping to job titles.
+
+- **Advanced:** sustained professional experience, technical decisions, solution evolution and implementation review.
+- **Applied:** hands-on experience in end-to-end projects or architecture studies, with demonstrable deliverables.
+- **Deepening:** existing implementation experience, with an ongoing focus on more complex scenarios.
+
+| Area | Depth | Evidence and application context |
 | --- | --- | --- |
-| Frontend engineering | Established | React, Next.js, TypeScript, JavaScript, HTML, CSS, responsive interfaces, accessibility |
-| Frontend architecture | Established | Design Systems, component libraries, Storybook, SOLID, state management, forms and shared contracts |
-| Technical leadership | Established | Mentoring, 1:1s, feedback, onboarding, code review, technical planning and architectural decisions |
-| Software quality | Established | Jest, React Testing Library, Vitest, Playwright, ESLint, SonarJS, Sentry and automated quality gates |
-| Web Performance & Technical SEO | Established | App Router, Server Components, SSR, SSG, ISR, code splitting, Core Web Vitals, metadata, canonical URLs and structured data |
-| Full-stack architecture | Practical | Monorepos, Turborepo, BFF, REST APIs, domain boundaries, shared Zod contracts and micro frontend studies |
-| AI-assisted engineering | Structured practice | Spec-driven development, agent coordination, reusable skills, automated constraints and iterative evaluation |
-| Backend engineering | Practical · Deepening | Node.js, Fastify, authentication, JWT, RBAC, payment integrations and webhooks |
-| Databases | Practical · Deepening | SQL, PostgreSQL, Supabase, MySQL, MongoDB, migrations, data modeling and RLS |
-| DevOps & infrastructure | Practical | GitHub Actions, CI/CD, pnpm, Vercel, Render, Dokploy and Terraform |
-
-**Levels:** Established = sustained professional experience; Practical = applied in projects or POCs; Structured practice = repeatable engineering workflows; Deepening = actively developing greater technical depth.
-
-## Technical stack
-
-| Category | Technologies |
-| --- | --- |
-| UI & styling | React, Next.js, MUI, Tailwind CSS, Styled Components, SCSS, Storybook, Figma |
-| State, forms & data | React Query, Context API, Zustand, Formik, React Hook Form, Yup, Zod, TanStack Table, Recharts, FullCalendar |
-| Backend & persistence | Node.js, Fastify, REST APIs, Supabase, PostgreSQL, MySQL, MongoDB |
-| Quality & tooling | Jest, React Testing Library, Vitest, Playwright, ESLint, Git, Vite, Webpack |
-| Delivery & analytics | GitHub Actions, Vercel, Render, Dokploy, Terraform, Google Analytics, Google Tag Manager |
-
-## AI engineering practices
-
-I use AI agents within a structured software development process, with explicit specifications, controlled execution and verifiable outcomes.
-
-| Practice | Application |
-| --- | --- |
-| Spec-Driven Development (SDD) | Technical specifications, task briefs and acceptance criteria before implementation |
-| Context Engineering | Canonical documentation, decision records and project continuity |
-| Harness Engineering | Execution tooling, hooks, architectural checks and automated validation |
-| Agent Orchestration | Specialized agents, task queues, scoped delegation and independent reviews |
-| Agent Skills | Reusable procedures and standardized execution |
-| Model Routing | Rule-based model and agent selection according to task, context and cost |
-| Agent Guardrails | Automated restrictions, protected operations and approval gates |
-| Evaluator-Optimizer | Iterative review, corrective tasks, redundancy removal and validation |
-| Human-in-the-Loop (HITL) | Human approval for critical decisions and product acceptance |
+| Frontend engineering | **Advanced** | React, Next.js and TypeScript across checkout, online education, banking, agribusiness and administrative systems. |
+| Frontend architecture | **Advanced** | Shared libraries, Design Systems, component organization, forms, state and typed contracts. |
+| Technical leadership | **Advanced** | Leadership of up to 5 developers, mentoring, 1:1s, code review, refinement, planning and architectural decisions. |
+| Software quality | **Advanced** | Behavioral, integration and E2E tests, code review and quality gates across applications and monorepos. |
+| Web Performance & Technical SEO | **Advanced** | Performance improvements at Firepay, SSG at Paraná Banco, and indexing, rendering and technical SEO at Casa das Bruxas. AEO/GEO are evolving applied practices. |
+| Full-stack architecture | **Applied** | [Casa das Bruxas](https://casadasbruxas.com/) and [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub): BFF, APIs, services, persistence, contracts and monorepos. |
+| AI agent engineering | **Applied · structured practice** | Specifications, context, skills, model selection, orchestration, protective hooks and independent reviews in personal projects. |
+| Backend engineering | **Deepening** | Node.js/Fastify API in Credit Decision Hub; server layer, authentication, authorization and payments in Casa das Bruxas. |
+| Databases | **Deepening** | MySQL in previous professional roles; MongoDB in Credit Decision Hub; PostgreSQL/Supabase, migrations, data modeling and RLS in Casa das Bruxas. |
+| DevOps & infrastructure | **Applied** | GitHub Actions CI/CD, Dokploy and Vercel deployments, Render and practical Terraform studies. |
 
 ## Selected projects
 
-| Project | Focus |
+| Project | Context | What it demonstrates |
+| --- | --- | --- |
+| [Casa das Bruxas](https://casadasbruxas.com/) | Independent project · web platform | Next.js, BFF, Supabase/PostgreSQL, authentication, authorization, payments, Web Performance and Technical SEO. |
+| [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub) | Full-stack POC | React, Node.js, Fastify, MongoDB, Zod contracts, tests, Databricks, CI/CD and Terraform. |
+| [Financial MFE Hub](https://github.com/Joseafs/financial-mfe-hub) | Architecture POC | Single-SPA, Webpack Module Federation, independent micro frontends, runtime composition and fallback. |
+| [Blog do Consignado](https://pbconsignado.com.br/blog-do-consignado/) | Professional project · Paraná Banco | Next.js, SSG, WordPress API as a headless CMS, SEO and analytics. |
+
+**Credit Decision Hub:** [Live application](https://credit-decision-hub-web.vercel.app) · [API documentation](https://credit-decision-api.onrender.com/documentation/)
+
+<details>
+<summary>Other projects and studies</summary>
+
+- [Next.js Boilerplate](https://github.com/Joseafs/boilerplate-next-styled-2024) — reusable foundation with TypeScript, testing, Storybook and code standards.
+- [Products CRUD Challenge](https://github.com/Joseafs/challenge-crud-dummyjson-next14) — API integration, components, forms and tests.
+- [Scheduling Application](https://github.com/Joseafs/nextjs-agendamentos) — scheduling flows with Next.js, TypeScript and Formik.
+
+</details>
+
+## Artificial Intelligence (AI)
+
+I use agents within a structured software development process, with clear specifications, controlled execution and verifiable outcomes. My focus is software engineering with agents, not model training.
+
+| Practice | Application |
 | --- | --- |
-| [Casa das Bruxas](https://casadasbruxas.com/) | Independent web platform; full-stack architecture with Next.js, BFF, Supabase, PostgreSQL, authorization, payments, performance and technical SEO |
-| [Credit Decision Hub](https://github.com/Joseafs/credit-decision-hub) | Full-stack portfolio POC: React, Fastify, MongoDB, Zod contracts, authentication, Databricks analytics, CI/CD and Terraform |
-| [Financial MFE Hub](https://github.com/Joseafs/financial-mfe-hub) | Architecture POC: Single-SPA, Webpack Module Federation, independent micro frontends, runtime composition and fallback |
-| [Next.js Boilerplate](https://github.com/Joseafs/boilerplate-next-styled-2024) | Reusable Next.js foundation with TypeScript, testing, Storybook and code standards |
-| [Products CRUD Challenge](https://github.com/Joseafs/challenge-crud-dummyjson-next14) | API integration, reusable components, forms and automated tests |
-| [Scheduling Application](https://github.com/Joseafs/nextjs-agendamentos) | Scheduling flows with Next.js, TypeScript, Formik and automated tests |
+| Spec-Driven Development (SDD) | Specifications, tasks and acceptance criteria before implementation. |
+| Context Engineering | Single source of truth, canonical documentation, decision records and continuity across sessions. |
+| Harness Engineering | Execution tooling, hooks, architectural checks and automated validation. |
+| Agent Orchestration | Task distribution among specialized agents, dependencies, scoped delegation and independent reviews. |
+| Agent Skills | Reusable procedures for standardized execution. |
+| Model Routing | Rule-based model and agent selection according to task, context, quotas and cost. |
+| Agent Guardrails | Automated restrictions, protected operations and approval gates. |
+| Evaluator-Optimizer | Implementation, review, corrective tasks, redundancy removal and validation cycles. |
+| Human-in-the-Loop (HITL) | Human supervision and approval of critical decisions and product acceptance. |
 
-Credit Decision Hub: [Live application](https://credit-decision-hub-web.vercel.app) · [API documentation](https://credit-decision-api.onrender.com/documentation/)
+Example: in my game development projects, I use versioned documentation, task queues with acceptance criteria, continuous execution skills, independent agent review and automated mechanisms that restrict actions outside established rules.
 
-## Current development focus
+## Technical stack
 
-Deepening Node.js internals, database transactions and query optimization, caching, asynchronous processing, API security and distributed systems.
+**Primary:** React.js · Next.js · TypeScript
+
+<details>
+<summary>View technical skills by category</summary>
+
+| Category | Technologies and practices |
+| --- | --- |
+| Frontend | React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, responsive design, accessibility |
+| Architecture | SOLID, Design Systems, monorepos, Turborepo, BFF, micro frontends |
+| Rendering & SEO | App Router, Server Components, SSR, SSG, ISR, code splitting, Web Performance, Technical SEO, AEO, GEO, WordPress API |
+| UI, state & data | MUI, Tailwind CSS, Styled Components, SCSS, React Query, Zustand, Context API, React Hook Form, Formik, Yup, Zod, TanStack Table, Recharts, FullCalendar, Storybook, Figma |
+| Integrations | REST APIs, API contracts, authentication, payment integrations |
+| Backend & persistence | Node.js, Fastify, SQL, PostgreSQL, MySQL, MongoDB, Supabase, RBAC, RLS |
+| Quality & observability | Jest, React Testing Library, Vitest, Playwright, SonarJS, ESLint, Sentry, code review |
+| Delivery & tooling | Git, GitHub, GitHub Actions, CI/CD, Vite, pnpm, Webpack, Vercel, Render, Dokploy, Terraform |
+| Analytics | Google Tag Manager, Google Analytics |
+
+</details>
+
+## Technical growth
+
+Deepening my understanding of Node.js internals, database transactions and query optimization, caching, asynchronous processing, API security and distributed systems.
 
 ---
 
